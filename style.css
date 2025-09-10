@@ -1,0 +1,20 @@
+.card{
+    width:300px;
+    height:150px;
+    border:1px solid black;
+    border-radius:10px;
+    box-shadow:2px 2px 10px grey;
+    margin:20px;
+    text-align:center;
+    color:white;
+    font-size:18px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.container{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+body {
+  background: linear-gradient(to right, #428C5E, #2E556E, #6E2E55, #6E472E);
+}
